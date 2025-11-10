@@ -1,0 +1,15 @@
+# Bỏ dataset và dữ liệu nặng
+dataset/
+data_split_2/
+Lap/
+*.zip
+*.rar
+
+# Bỏ môi trường ảo và file hệ thống
+.venv/
+__pycache__/
+.idea/
+*.pyc
+
+# Nếu có file model quá nặng, không muốn up
+# fruit_model.h5
